@@ -1,0 +1,11 @@
+machine_name,production_line_id
+Injection Mold Press #1,1
+Injection Mold Press #2,1
+Assembly Station #1,2
+Assembly Station #2,2
+Crimping Machine #5,3
+Crimping Machine #6,3
+Crimping Machine #7,3
+Crimping Machine #8,3
+Soldering Station #1,4
+Soldering Station #2,4

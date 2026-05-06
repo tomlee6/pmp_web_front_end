@@ -1,0 +1,70 @@
+/* ===== Charts Grid ===== */
+.charts-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+  margin-bottom: 24px;
+}
+
+@media (max-width: 1100px) {
+  .charts-row { grid-template-columns: 1fr; }
+}
+
+.chart-card {
+  background: var(--bg-card, #ffffff);
+  border: 1px solid var(--border-soft, #EEF2F6);
+  border-radius: var(--radius-md, 10px);
+  padding: 20px 22px;
+  box-shadow: var(--shadow-sm);
+  transition: box-shadow 0.2s ease;
+}
+
+.chart-card:hover {
+  box-shadow: var(--shadow-md);
+}
+
+.chart-card h3 {
+  font-size: 15px;
+  font-weight: 600;
+  margin-bottom: 16px;
+  color: var(--text-primary, #0F172A);
+  letter-spacing: -0.01em;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.chart-card.full-width {
+  grid-column: 1 / -1;
+}
+
+/* Recharts overrides for a cleaner look */
+.recharts-cartesian-grid-horizontal line,
+.recharts-cartesian-grid-vertical line {
+  stroke: #EEF2F6;
+}
+
+.recharts-cartesian-axis-tick text {
+  fill: #64748B;
+  font-size: 11px;
+  font-weight: 500;
+}
+
+.recharts-default-tooltip {
+  border: 1px solid #E2E8F0 !important;
+  border-radius: 8px !important;
+  box-shadow: 0 4px 12px rgba(15,23,42,0.08) !important;
+  padding: 10px 12px !important;
+}
+
+.recharts-tooltip-label {
+  color: #0F172A !important;
+  font-weight: 600 !important;
+  margin-bottom: 4px !important;
+}
+
+.recharts-legend-item-text {
+  color: #64748B !important;
+  font-size: 12px !important;
+}

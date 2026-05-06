@@ -1,0 +1,80 @@
+/* ===== Table Card wrapper ===== */
+.chart-card > .table-header,
+.chart-card > .admin-table {
+  /* live inside chart-card, keep as-is */
+}
+
+/* ===== Table ===== */
+.admin-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  font-size: 13px;
+}
+
+.admin-table thead th {
+  text-align: left;
+  padding: 11px 14px;
+  background: var(--bg-subtle, #F8FAFC);
+  font-weight: 600;
+  color: var(--text-secondary, #64748B);
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  border-bottom: 1px solid var(--border-soft, #EEF2F6);
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+
+.admin-table thead th:first-child { border-top-left-radius: 8px; }
+.admin-table thead th:last-child { border-top-right-radius: 8px; }
+
+.admin-table tbody td {
+  padding: 12px 14px;
+  border-bottom: 1px solid var(--border-soft, #EEF2F6);
+  color: var(--text-primary, #0F172A);
+  vertical-align: middle;
+}
+
+.admin-table tbody tr:nth-child(even) td {
+  background: #FCFDFE;
+}
+
+.admin-table tbody tr:hover td {
+  background: #F1F5F9;
+}
+
+.admin-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+/* ===== Table Header Bar ===== */
+.table-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 14px;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.table-header h3 {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--text-primary, #0F172A);
+  letter-spacing: -0.01em;
+}
+
+.table-actions {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.admin-table .empty-state-row td {
+  text-align: center;
+  padding: 32px 14px;
+  color: var(--text-muted, #94A3B8);
+  font-style: italic;
+}

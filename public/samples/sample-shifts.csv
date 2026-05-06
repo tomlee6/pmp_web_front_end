@@ -1,0 +1,5 @@
+shift_name,start_time,end_time
+Shift A,06:00:00,14:00:00
+Shift B,14:00:00,22:00:00
+Shift C,22:00:00,06:00:00
+General Shift,09:00:00,18:00:00

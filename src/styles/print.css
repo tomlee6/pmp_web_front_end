@@ -1,0 +1,92 @@
+/* ===== Print / PDF ===== */
+@media print {
+  @page {
+    size: A4;
+    margin: 14mm 12mm;
+  }
+
+  body, html {
+    background: white !important;
+    color: #000;
+    font-size: 11pt;
+  }
+
+  /* Hide chrome: sidebar, buttons, upload controls */
+  .admin-sidebar,
+  .btn,
+  .btn-pdf,
+  .btn-primary,
+  .btn-outline,
+  .csv-upload-label,
+  .sample-csv-link,
+  .no-print {
+    display: none !important;
+  }
+
+  /* Full-width main content */
+  .admin-main {
+    margin-left: 0 !important;
+    width: 100% !important;
+  }
+
+  .admin-content {
+    padding: 0 !important;
+  }
+
+  /* Clean header */
+  .admin-header {
+    box-shadow: none !important;
+    border-bottom: 2px solid #212121 !important;
+    padding: 8px 0 12px !important;
+    margin-bottom: 16px !important;
+    background: white !important;
+  }
+  .admin-header h1 { font-size: 16pt; }
+  .admin-header .admin-user { font-size: 10pt; color: #555; }
+
+  /* Month selector → plain text */
+  .month-select {
+    appearance: none !important;
+    -webkit-appearance: none !important;
+    border: none !important;
+    background: none !important;
+    font-weight: 600 !important;
+    font-size: 11pt !important;
+    padding: 0 !important;
+    color: #000 !important;
+    pointer-events: none;
+  }
+
+  /* Cards: flat borders, no shadows */
+  .chart-card,
+  .admin-stat-card,
+  .settings-section {
+    box-shadow: none !important;
+    border: 1px solid #BDBDBD !important;
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  /* Tables readable on paper */
+  .admin-table {
+    border-collapse: collapse !important;
+    width: 100%;
+  }
+  .admin-table th,
+  .admin-table td {
+    border: 1px solid #9E9E9E !important;
+    padding: 6px 8px !important;
+    font-size: 10pt;
+  }
+  .admin-table th { background: #F0F0F0 !important; color: #000; }
+
+  /* Charts: let them render at natural height */
+  .recharts-wrapper,
+  .recharts-surface { overflow: visible !important; }
+
+  /* Avoid breaking a chart across pages */
+  .charts-row { page-break-inside: avoid; break-inside: avoid; }
+
+  /* Hide table action column (Edit/Delete) */
+  .action-edit, .action-delete { display: none !important; }
+}

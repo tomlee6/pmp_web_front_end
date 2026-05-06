@@ -1,0 +1,106 @@
+/* ===== Main Area ===== */
+.admin-main {
+  flex: 1;
+  margin-left: var(--sidebar-width, 230px);
+  min-height: 100vh;
+  background: var(--bg-app, #F4F6FA);
+}
+
+.admin-header {
+  background: linear-gradient(180deg, var(--sidebar-bg, #002A5C) 0%, var(--sidebar-bg-2, #003478) 100%);
+  padding: 16px 32px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 1px 0 rgba(15,23,42,0.04);
+  color: #ffffff;
+  position: sticky;
+  top: 0;
+  z-index: 50;
+}
+
+.admin-header-titles {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.admin-header h1 {
+  font-size: 19px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  color: #ffffff;
+  line-height: 1.2;
+}
+
+.admin-header-subtitle {
+  font-size: 12px;
+  color: rgba(255,255,255,0.75);
+  font-weight: 500;
+  letter-spacing: 0.2px;
+}
+
+/* ----- User chip ----- */
+.admin-header-user {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 4px 4px 4px 14px;
+  background: rgba(255,255,255,0.12);
+  border: 1px solid rgba(255,255,255,0.15);
+  border-radius: 999px;
+  transition: background 0.15s ease;
+}
+
+.admin-header-user:hover {
+  background: rgba(255,255,255,0.18);
+}
+
+.admin-header-user-text {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  line-height: 1.2;
+}
+
+.admin-header-user-name {
+  font-size: 13px;
+  font-weight: 600;
+  color: #ffffff;
+}
+
+.admin-header-user-role {
+  font-size: 11px;
+  color: rgba(255,255,255,0.75);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  font-weight: 500;
+}
+
+.admin-header-avatar {
+  width: 34px;
+  height: 34px;
+  border-radius: 999px;
+  background: #ffffff;
+  color: #1a5134;
+  font-size: 12px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  letter-spacing: 0.02em;
+  box-shadow: 0 1px 2px rgba(0,0,0,0.12);
+}
+
+/* Legacy class kept for safety */
+.admin-user {
+  font-size: 13px;
+  color: #ffffff;
+}
+
+.admin-content {
+  padding: 24px 32px 40px;
+  max-width: 1600px;
+  margin: 0 auto;
+}
